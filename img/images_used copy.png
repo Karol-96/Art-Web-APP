@@ -1,0 +1,12 @@
+# This is a placeholder file for the images folder
+# In a real project, this would contain actual image files used in the website
+# For this assignment, we're using external image URLs from Unsplash for demonstration purposes
+
+# Images used in this project:
+# - Homepage featured artworks: Unsplash stock photos
+# - Gallery artworks: Unsplash stock photos  
+# - Artist avatars: Unsplash profile photos
+# - Artwork previews: Unsplash stock photos
+
+# The actual images are loaded dynamically from external URLs to demonstrate functionality
+# without requiring large file uploads for this assignment. 
